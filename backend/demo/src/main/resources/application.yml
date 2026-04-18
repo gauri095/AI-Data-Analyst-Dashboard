@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: ai-data-analyst
+  datasource:
+    url: jdbc:postgresql://localhost:5432/DBDataAnalyst
+    username: postgres
+    password: P@ssword
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+
+# File upload limits
+servlet:
+    multipart:
+      enabled: true
+      max-file-size: 50MB
+      max-request-size: 52MB
+
+claude:
+  api:
+    key: sk-ant-2afbf60b-35ae-44d8-bc99-74880b0fe1a2   # ← Your Claude API key
+    model: claude-3-5-sonnet-20241022    
